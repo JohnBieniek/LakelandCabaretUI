@@ -23,7 +23,7 @@ The repository integration is local until it is committed and pushed. GitHub App
 | --- | --- |
 | Business details & hours | Name, phone, email, address, hours, and footer tagline |
 | Page headings, text & main photos | Intro text, section labels, headings, paragraphs, hero/about photos and alternative text |
-| Service cards | Names, descriptions, short supporting text, and photo/officiant card images |
+| Service cards | Music & DJ and Fire & Flow Performance names, descriptions, and short supporting text; use Slideshow photos to change their images |
 | Services & prices | Pricing groups, descriptions, service names, prices, and notes |
 | Slideshow photos | The 10 music photos and 8 fire photos, with alternative text |
 | Staff profiles | Names, roles, biographies, portraits, and alternative text |
