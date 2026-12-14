@@ -1,6 +1,6 @@
 # Lakeland Cabaret UI
 
-A responsive Angular 22 website for Lakeland Cabaret, a Mid-Michigan entertainment collective offering music, fire performance, photography, videography, and wedding officiation.
+A responsive Angular 22 website for Lakeland Cabaret, a Mid-Michigan entertainment collective offering music and DJ services, fire shows, and flow performances for weddings, parties, festivals, and community celebrations.
 
 ## Client content editor
 
